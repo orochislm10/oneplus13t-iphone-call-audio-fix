@@ -1,0 +1,15 @@
+OnePlus 13T iPhone Call Audio Fix
+Copyright 2026 orochislm10
+https://github.com/orochislm10/oneplus13t-iphone-call-audio-fix
+
+This product includes software developed by orochislm10, licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+Scope: the Apache License covers only the module scripts and documentation
+(README.md, src/module.prop, src/customize.sh, src/post-fs-data.sh,
+src/service.sh, src/META-INF/).
+
+It does NOT cover the files in src/files/ (resourcemanager.xml,
+usecaseKvManager.xml, mixer_paths.xml, acdb_cal.acdb). Those are proprietary
+files of OPPO / OnePlus, redistributed unmodified from
+https://github.com/yankedi/proprietary_vendor_oneplus_pagani (commit ea655f8).
